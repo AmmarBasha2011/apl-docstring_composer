@@ -1,20 +1,20 @@
 {
-  "name": "docstring_composer",
-  "package": "docstring-composer",
-  "version": "1.0.0",
-  "title": "مكتبة docstring_composer — مكتبة docstring_composer للغة APL للغة APL",
-  "description": "مكتبة docstring_composer للغة APL. كلمات عربية للغة APL تلف حزمة docstring_composer.",
-  "entry": "docstring_composer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "docstring-composer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "docstring_composer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-docstring_composer"
+ "name": "docstring_composer",
+ "package": "docstring-composer",
+ "version": "1.0.0",
+ "title": "مكتبة docstring_composer للغة APL",
+ "description": "مكتبة docstring_composer للغة APL. كلمات عربية للغة APL تلف حزمة docstring_composer.",
+ "entry": "docstring_composer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "docstring-composer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "docstring_composer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-docstring_composer"
 }
